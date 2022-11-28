@@ -9,10 +9,3 @@ d
 
 ## Esempio
 
-
-
-- User Journey
-- Criticità
-- Fase di ideazione
-- Esempi e referenze
-- Soluzione
