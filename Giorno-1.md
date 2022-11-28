@@ -16,7 +16,7 @@ https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blo
 
 Infine ci ci siamo immaginati un abbozzo del funzionamento tecnico del prodotto
 
-- Necessario il GPS per capire le condizioni di luce
-_ Necessaria una batteria
+1. - Necessario il GPS per capire le condizioni di luce
+2. - Necessaria una batteria
 
 https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9571%20(2).png
