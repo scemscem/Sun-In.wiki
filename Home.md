@@ -53,10 +53,8 @@ In sintesi, Sun-In è una lampada intelligente progettata per riprodurre artific
 -  Il prototipo consiste in una lampada funzionante nella sola città di Torino
 - La funziona principale svolta dalla lampada è la seguente: riprodurre artificialmente la luce naturale del sole nei luoghi artificiali, per chi lavora al chiuso o per chi vive in una zona con poca luce solare
 - La lampada si accende e si spegne rispetto all’ora locale della città di riferimento
-- L’accensione e lo spegnimento graduale non consistono soltanto nell’attivazione/disattivazione dei singoli led di una strip-led ma anche nelle variazione di intensità dei singoli led
-- Le sorgenti di dati utili provengono da arduino per comprendere quali output dare in termini di luminosità, sono generati da un settaggio iniziale in cui vengono specificati una data ed un’ora specifica (nel caso del prototipo, fanno riferimento alla città di Torino)
-- La variabile principale che determina l’ora di accensione e l’ora di spegnimento è la posizione del giorno nell’anno
-- La variabile principale che determina l'intensità della luce del led è l’ora nel giorno
+- La funzione principale che rispecchia l’ora di accensione (alba) e l’ora di spegnimento (tramonto) con la posizione del giorno nell’anno
+- La funzione principale che determina l'intensità della luce del led, che va da 0 a 255, è rispecchiata dall’ora nel giorno
 - Infine in base alle stagioni nell’anno, il colore del led va da una luce più fredda ad una più calda riproducendo quella naturale
 
 
