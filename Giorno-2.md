@@ -1,1 +1,0 @@
-qui scriviamo cosa abbiamo fatto nel giorno 2
