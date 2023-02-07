@@ -29,4 +29,4 @@ Inoltre abbiamo utilizzato questi giorni per capire i dettagli tecnici del funzi
 
 Oggi siamo andati al FabLab per cominciare a dare una forma al nostro prodotto, abbiamo tagliato dei disci circolari, derivati da un pannello di plexiglass, grazie ad una stampante laser
 
-![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/file%201.MP4)
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/45bc9d71ba2390b1e9c76f48ff49ac0780816046/file%201.2.png)
