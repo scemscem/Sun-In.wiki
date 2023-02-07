@@ -16,8 +16,6 @@ E abbiamo identificato le soluzioni esistenti simili a INRA
 
 Infine ci ci siamo immaginati un abbozzo del funzionamento tecnico del prodotto
 
-![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/436db70e727fec7c2bdfb761ef13021a9098b988/file%203.JPG)
-
 1. - Necessario il GPS per capire le condizioni di luce
 2. - Necessaria una batteria
 
