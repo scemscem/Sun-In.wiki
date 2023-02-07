@@ -62,4 +62,4 @@ Oggi è il 15/01/2023.
 
 Stiamo terminando gli ultimi preparativi per presentare Sun-In, tutto è pronto e stiamo curando la parte di presentazione, realizzando un sito che è raggiungibile a questo link : https://www.figma.com/proto/6uIWCY7Lb5XEpVJDQiupnY/Physical-computing---progetto-d'esame---Conti-e-Haffou?node-id=1830%3A200&scaling=scale-down&page-id=1792%3A343&starting-point-node-id=1830%3A650 
 
-Abbiamo anche dei video!
+Abbiamo anche un video! https://vimeo.com/796632371
