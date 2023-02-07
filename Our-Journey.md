@@ -50,8 +50,14 @@ Siamo andati avanti con la programmazione del codice per raffinare luci e colori
 
 Oggi è il 1/01/2023.
 
-Iniziamo quest'anno alla grande concentrandoci interamente sulla parte di desisng, dipingendo di bianco i cerchi in legno che conmpogono la parte estetica ed esterna di Sun.In
+Iniziamo quest'anno alla grande concentrandoci interamente sulla parte di desisng, dipingendo di bianco i cerchi in legno che conmpogono la parte estetica ed esterna di Sun-in.
 
-![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/fca8c98914d1f16a080e701980e9580cb1b3bae7/Ok%208.JPG)
+Purtroppo ci siamo dimenticati di fare le foto ma è stata una giornata molto divertente.
 
-ok
+**Stiamo anche creando una box per inserire Sun-In.**
+
+É composta da fogli di giornale fissati una forma sferica grazie alla colla vinilica, il tutto dipinto di bianco sia all'interno che all'esterno e tenuto chiuso da gancio e un pezzo di di velcro.
+
+Oggi è il 15/01/2023.
+
+Stiamo terminando gli ultimi preparativi per presentare Sun-In, tutto è pronto e stiamo curandio la parte di presentazione, realizzando un sito che è raggiungibile a questo link : https://www.figma.com/proto/6uIWCY7Lb5XEpVJDQiupnY/Physical-computing---progetto-d'esame---Conti-e-Haffou?node-id=1830%3A200&scaling=scale-down&page-id=1792%3A343&starting-point-node-id=1830%3A650 
