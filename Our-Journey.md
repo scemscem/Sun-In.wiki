@@ -26,3 +26,7 @@ Oggi è il 10/12.
 Dopo alcune riflessioni abbiamo cambiato il nome del prodotto in Sun-In, ci sembra più lineare e comprensibile.
 
 Inoltre abbiamo utilizzato questi giorni per capire i dettagli tecnici del funzionamento e siamo giunti alla conclusione che non useremo il GPS perchè il setting del primo prototipo lo faremo sulla città di Torino con delle variabili fisse.
+
+Oggi siamo andati al FabLab per cominciare a dare una forma al nostro prodotto, abbiamo tagliato dei disci circolari, derivati da un pannello di plexiglass, grazie ad una stampante laser
+
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/file%201.MP4)
