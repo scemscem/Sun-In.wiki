@@ -54,7 +54,6 @@ Oggi è il 1/01/2023.
 
 Iniziamo quest'anno alla grande concentrandoci interamente sulla parte di desisng, dipingendo di bianco i cerchi in legno che conmpogono la parte estetica ed esterna di Sun.In
 
-![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/436db70e727fec7c2bdfb761ef13021a9098b988/file%2011.HEIC)
-
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/Ok%208.JPG)
 ![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/436db70e727fec7c2bdfb761ef13021a9098b988/file%2012.HEIC)
 
