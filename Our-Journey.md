@@ -6,17 +6,17 @@ Abbiamo selezionato l'idea di INRA (illuminazione naturale riprodotta artificial
 
 Ecco alcuni schizzi del diario in cui abbiamo identificato il problema, un concept e dei limiti del prodotto
 
-https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9569.png
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9569.png)
 
 Successivamente ci siamo soffermati sul capire più a fondo il legame tra illuminazione, sonno, ambiente.
 
 E abbiamo identificato le soluzioni esistenti simili a INRA
 
-https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9570%20(2).png
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9570%20(2).png)
 
 Infine ci ci siamo immaginati un abbozzo del funzionamento tecnico del prodotto
 
 1. - Necessario il GPS per capire le condizioni di luce
 2. - Necessaria una batteria
 
-https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9571%20(2).png
+![](https://github.com/scemscem/ILLUMINAZIONE-NATURALE-ROPRODOTTA-ARTIFICALMENTE/blob/main/IMG_9571%20(2).png)
